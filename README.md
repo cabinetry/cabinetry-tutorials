@@ -7,7 +7,7 @@ This repository collects tutorial material for [cabinetry](https://github.com/sc
 - `example.ipynb`: walkthrough for basic `cabinetry` usage, [run on Binder](https://mybinder.org/v2/gh/cabinetry/cabinetry-tutorials/master?filepath=example.ipynb)!
 - `HEPData_workspace.ipynb`: using `cabinetry` with a workspace from HEPData, [run on Binder](https://mybinder.org/v2/gh/cabinetry/cabinetry-tutorials/master?filepath=HEPData_workspace.ipynb)!
 
-You can also run locall via [pixi](https://pixi.prefix.dev/): `pixi run jupyter`.
+You can also run locally via [pixi](https://pixi.prefix.dev/): `pixi run jupyter`.
 
 See also the [PyHEP 2021 talk: *"Binned template fits with cabinetry"*](https://indico.cern.ch/event/1019958/contributions/4421868/) and the associated notebook in the [PyHEP-2021-cabinetry](https://github.com/alexander-held/PyHEP-2021-cabinetry/) repository.
 The [PyHEP 2022 talk *"End-to-end physics analysis with Open Data: the Analysis Grand Challenge"*](https://indico.cern.ch/event/1150631/contributions/5000592/) shows `cabinetry` in use in a full analysis pipeline.
