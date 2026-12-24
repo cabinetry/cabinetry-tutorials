@@ -1,1 +1,1 @@
-cabinetry[contrib]==0.6.0
+cabinetry[contrib]==0.7.0

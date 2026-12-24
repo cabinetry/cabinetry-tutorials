@@ -7,3 +7,7 @@ tables/
 
 # HEPData example
 bottom-squarks*
+
+# pixi environments
+.pixi/*
+!.pixi/config.toml
