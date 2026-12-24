@@ -7,9 +7,10 @@ This repository collects tutorial material for [cabinetry](https://github.com/sc
 - `example.ipynb`: walkthrough for basic `cabinetry` usage, [run on Binder](https://mybinder.org/v2/gh/cabinetry/cabinetry-tutorials/master?filepath=example.ipynb)!
 - `HEPData_workspace.ipynb`: using `cabinetry` with a workspace from HEPData, [run on Binder](https://mybinder.org/v2/gh/cabinetry/cabinetry-tutorials/master?filepath=HEPData_workspace.ipynb)!
 
+You can also run locally via [pixi](https://pixi.prefix.dev/): `pixi run lab`.
+
 See also the [PyHEP 2021 talk: *"Binned template fits with cabinetry"*](https://indico.cern.ch/event/1019958/contributions/4421868/) and the associated notebook in the [PyHEP-2021-cabinetry](https://github.com/alexander-held/PyHEP-2021-cabinetry/) repository.
 The [PyHEP 2022 talk *"End-to-end physics analysis with Open Data: the Analysis Grand Challenge"*](https://indico.cern.ch/event/1150631/contributions/5000592/) shows `cabinetry` in use in a full analysis pipeline.
 
 The tutorials in this repository are generally kept up-to-date with the latest available `cabinetry` version.
-They are currently compatible with `cabinetry` [`v0.6.0`](https://github.com/scikit-hep/cabinetry/releases/tag/v0.6.0).
-This `cabinetry` version requires Python 3.8 or newer, since `cabinetry` dropped support for Python 3.7 with version [`v0.6.0`](https://github.com/scikit-hep/cabinetry/releases/tag/v0.6.0).
+They are currently compatible with `cabinetry` [`v0.7.0`](https://github.com/scikit-hep/cabinetry/releases/tag/v0.7.0).
